@@ -1,16 +1,10 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MZF96W96"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Let Kids Have Fun with Randa: cartoon grammar, the 12 tenses as stories, irregular verbs, songs, games, phonics and flashcards for children aged 3 to 12.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Let Kids Have Fun with Randa</title>
+<meta name="description" content="Cartoon grammar lessons, the 12 English tenses as stories, flashcards, word families, prefixes and suffixes, irregular verbs and games for children aged 3 to 12.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@500;700;800&family=Cairo:wght@600;700&display=swap">
 <style>
@@ -310,7 +304,7 @@ section.zone{padding-block:44px 20px}
 .stars .sep{opacity:.45}
 .stars.bump{animation:pop .5s cubic-bezier(.3,1.6,.5,1)}
 .b-ocean{background:var(--ocean)}
-.ptabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.ptabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-bottom:14px}
 .ptab{border:3px solid var(--ink);border-radius:22px;padding:12px 6px;font-family:var(--display);font-weight:800;font-size:1.15rem;color:#fff;box-shadow:0 6px 0 var(--ink);display:flex;flex-direction:column;align-items:center;gap:2px;transition:transform .12s,box-shadow .12s}
 .ptab .ic{font-size:2rem;line-height:1.1}
 .ptab:hover{transform:translateY(-2px)}
@@ -534,10 +528,68 @@ section.zone{padding-block:44px 20px}
 .irr-opts button.right{background:var(--grass);color:#fff}
 .irr-opts button.wrong{background:var(--coral-soft);animation:shake .4s}
 
+/* ===== Word Families & Quiz Lab ===== */
+.b-sun{background:var(--sun);color:var(--ink)}
+.ptab[data-tab="lab"]{background:#E0408A}
+.wf-pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:10px;margin-bottom:18px}
+.wfk{border:3px solid var(--ink);border-radius:18px;background:var(--c);padding:8px 4px;display:flex;flex-direction:column;align-items:center;box-shadow:0 4px 0 var(--ink);transition:transform .12s;color:var(--ink)}
+.wfk b{font-family:var(--display);font-size:1.6rem;line-height:1.1}
+.wfk small{font-weight:800;font-size:.72rem;color:var(--ink-2)}
+.wfk:hover{transform:translateY(-3px)}
+.wfk[aria-pressed="true"]{outline:4px solid var(--ink);outline-offset:2px;transform:translateY(3px);box-shadow:0 1px 0 var(--ink)}
+.wfk.dim{opacity:.45}
+.wfhead{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-bottom:14px}
+.wfbig{font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,9vw,4.4rem);line-height:1;border:4px solid var(--ink);border-radius:26px;padding:6px 22px;background:var(--c);box-shadow:0 6px 0 var(--ink)}
+.wfcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.wfcard{position:relative;border:3px solid var(--ink);border-radius:20px;background:var(--paper);box-shadow:0 5px 0 var(--ink);display:flex}
+.wfsay{flex:1;border:0;background:none;padding:12px 6px 14px;display:flex;flex-direction:column;align-items:center;gap:2px;border-radius:18px}
+.wfsay:hover,.wfsay.hit{background:var(--sun-soft)}
+.wfsay .em{font-size:2.6rem;line-height:1.1}
+.wfsay .w{font-family:var(--display);font-weight:800;font-size:1.7rem;line-height:1.1}
+.wfsay .w .e{color:var(--coral)}
+.wfsay .ar{font-family:var(--ar);font-weight:700;direction:rtl;color:var(--ink-2)}
+.wfcard .ibtn{position:absolute;top:6px;right:6px;padding:0 7px;font-size:.8rem}
+.wfclue{display:flex;gap:12px;align-items:center;justify-content:center;font-size:3rem;margin:4px 0;line-height:1.2}
+.wfclue .ar{font-family:var(--ar);font-size:1.6rem;font-weight:700}
+.wfword{font-family:var(--display);font-weight:800;font-size:clamp(2.6rem,10vw,4rem);text-align:center;margin:6px 0 12px;line-height:1.3}
+.wfword .gap{display:inline-block;min-width:1.6em;border-bottom:5px dashed var(--grape);color:var(--grape)}
+.wfword .gap.on{border-bottom-color:transparent;color:var(--grass)}
+.wfword .e{color:var(--coral)}
+.wfword .drop{font-size:1.4rem;min-width:2.2em;min-height:1.6em}
+.buckets{display:flex;gap:12px;margin-bottom:14px}
+.drop.bucket{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:6px;flex:1;min-width:0;min-height:150px;margin:0;padding:10px;border-radius:22px}
+.bucket .bk{font-family:var(--display);font-weight:800;font-size:1.7rem;text-align:center;line-height:1.1}
+.bucket .bw{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.bucket .bw span{background:var(--grass);color:#fff;border:2px solid var(--ink);border-radius:10px;padding:2px 10px;font-weight:800}
+.labtag{display:inline-block;border:2px solid var(--ink);border-radius:999px;padding:1px 12px;font-weight:800;font-size:.85rem;background:var(--sun-soft);margin-bottom:6px}
+.labstmt{font-family:var(--display);font-weight:700;font-size:clamp(1.4rem,3.6vw,2rem);text-align:center;margin:8px 0 16px;line-height:1.3}
+.ordans{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:62px;padding:10px;border-radius:18px;border:3px dashed var(--grape);background:var(--grape-soft);margin:10px 0}
+.ordbtn{border:3px solid var(--ink);background:var(--sun);border-radius:14px;padding:6px 14px;font-family:var(--display);font-weight:800;font-size:1.2rem;box-shadow:0 3px 0 var(--ink)}
+.ordans .ordbtn{background:var(--grass);color:#fff}
+.bonusbtn{background:var(--sun)}
+
+@media (max-width:600px){.buckets{gap:8px}.drop.bucket{padding:8px}}
+#wfArea .choices,#panelLab .choices{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/* ===== Prefixes & Suffixes (kids) ===== */
+.afgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.afcard{border:3px solid var(--ink);border-radius:22px;background:var(--paper);box-shadow:0 5px 0 var(--ink);overflow:hidden;min-width:0}
+.afcard.dim{opacity:.5}
+.afh{display:flex;gap:10px;align-items:center;padding:10px 12px;background:var(--c);border-bottom:3px solid var(--ink)}
+.afk{font-family:var(--display);font-weight:800;font-size:2rem;line-height:1;background:var(--paper);border:3px solid var(--ink);border-radius:14px;padding:2px 12px}
+.afm{display:flex;flex-direction:column;flex:1;min-width:0;line-height:1.25}
+.afm .ar{font-family:var(--ar);font-weight:700;direction:rtl;text-align:right;color:var(--ink-2);font-size:.95rem}
+.afex{display:grid;gap:8px;padding:12px}
+.afw{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:center;border:2px solid var(--line);border-radius:14px;background:var(--paper);padding:6px 12px;text-align:left}
+.afw:hover,.afw.hit{background:var(--sun-soft);border-color:var(--ink)}
+.afw .em{font-size:1.7rem;line-height:1}
+.afw .fm{font-weight:700;color:var(--ink-2)}
+.afw .fm i{font-style:normal;color:var(--coral);font-weight:800}
+.afw b{font-family:var(--display);font-size:1.3rem}
+#afPanel .choices{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
 </style>
-</head>
-<body>
+
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#home" aria-label="Let Kids Have Fun with Randa, home"><span class="owl-slot"></span>Fun with Randa</a>
@@ -546,6 +598,8 @@ section.zone{padding-block:44px 20px}
       <a href="#tenses">12 Tenses</a>
       <a href="#flashcards">Flashcards</a>
       <a href="#irregular">Irregular Verbs</a>
+      <a href="#families">Word Families</a>
+      <a href="#affixes">Prefixes &amp; Suffixes</a>
       <a href="#play">Play Zone</a>
       <a href="#parents">Parents</a>
     </nav>
@@ -564,6 +618,7 @@ section.zone{padding-block:44px 20px}
           <a class="bigbtn b-grass" href="#tenses">📖 Tense stories</a>
           <a class="bigbtn b-grape" href="#flashcards">🃏 Flashcards</a>
           <a class="bigbtn b-ocean" href="#play">🎮 Play Zone</a>
+          <a class="bigbtn b-sun" href="#families">🔤 Word Families</a>
         </div>
       </div>
       <div class="hero-owl"><div class="say">Hoot! I'm Ollie!</div><span class="owl-slot"></span></div>
@@ -647,6 +702,20 @@ section.zone{padding-block:44px 20px}
     <div class="irr-game" id="irrGame"></div>
   </section>
 
+  <section class="zone wrap" id="families">
+    <div class="zone-head">
+      <h2><span class="blob" style="background:var(--sun)" aria-hidden="true">🔤</span>Word Families</h2>
+      <p>Words that end the same way are a family! Pick a family like -at, -ed, -all or -ight, hear every word, then play five games to practise it.</p>
+    </div>
+    <div class="wf-pick" id="wfPick"></div>
+    <div class="ppanel" id="wfPanel"></div>
+  </section>
+
+  <section class="zone wrap" id="affixes">
+    <div class="zone-head"><h2><span class="blob" style="background:var(--grass)" aria-hidden="true">🧩</span>Prefixes &amp; Suffixes</h2><p>Little word parts that change a word! A prefix goes at the start, a suffix goes at the end.</p></div>
+    <div class="ppanel" id="afPanel"></div>
+  </section>
+
   <section class="zone wrap" id="play">
     <div class="zone-head">
       <h2><span class="blob" style="background:var(--ocean);color:#fff" aria-hidden="true">♪</span>Play Zone</h2>
@@ -657,6 +726,7 @@ section.zone{padding-block:44px 20px}
       <button class="ptab" role="tab" data-tab="games" aria-selected="false"><span class="ic" aria-hidden="true">🧩</span>Games</button>
       <button class="ptab" role="tab" data-tab="stories" aria-selected="false"><span class="ic" aria-hidden="true">📚</span>Stories</button>
       <button class="ptab" role="tab" data-tab="phonics" aria-selected="false"><span class="ic" aria-hidden="true">🔊</span>Phonics</button>
+      <button class="ptab" role="tab" data-tab="lab" aria-selected="false"><span class="ic" aria-hidden="true">🧠</span>Quiz Lab</button>
       <button class="ptab" role="tab" data-tab="badges" aria-selected="false"><span class="ic" aria-hidden="true">🏅</span>Badges</button>
     </div>
     <div class="ptool"><button class="musicbtn" id="pzSound" aria-pressed="true">🔊 Sounds on</button></div>
@@ -664,6 +734,7 @@ section.zone{padding-block:44px 20px}
     <div class="ppanel" role="tabpanel" data-panel="games" id="panelGames" hidden></div>
     <div class="ppanel" role="tabpanel" data-panel="stories" id="panelStories" hidden></div>
     <div class="ppanel" role="tabpanel" data-panel="phonics" id="panelPhonics" hidden></div>
+    <div class="ppanel" role="tabpanel" data-panel="lab" id="panelLab" hidden></div>
     <div class="ppanel" role="tabpanel" data-panel="badges" id="panelBadges" hidden></div>
   </section>
 </main>
@@ -2165,10 +2236,442 @@ $('#irrGame').addEventListener('click', e => {
   }
 });
 
+/* ---------- Extra bonus questions (a 5-question bonus round after each quiz: true/false, odd-one-out, find the right sentence…) ---------- */
+const QUIZ_EXTRA = {
+ nouns:[['Odd one out: which word is NOT a noun?',['cat','run','school'],1],['True or false: “teacher” is a noun for a person.',['True','False'],0],['Which word names a place?',['park','jump','blue'],0],['Which word is a thing?',['pencil','happy','sing'],0],['“Cairo” is a special name, so it starts with a ___ letter.',['capital','small','red'],0]],
+ verbs:[['Odd one out: which word is NOT a verb?',['dance','book','eat'],1],['True or false: “sleep” is an action word.',['True','False'],0],['Which sentence has a verb?',['The red ball.','Sami runs fast.','A big house.'],1],['What is the verb in: “Lulu eats a carrot.”?',['Lulu','eats','carrot'],1],['Which word means “يقرأ”?',['read','red','run'],0]],
+ plurals:[['Which is correct?',['two childs','two children','two childrens'],1],['True or false: The plural of “tooth” is “tooths”.',['True','False'],1],['Odd one out: which plural is NOT made by adding s?',['dogs','cars','mice'],2],['One watch, two ___.',['watchs','watches','watchies'],1],['One leaf, two ___.',['leafs','leaves','leafes'],1]],
+ prepositions:[['True or false: A bird flying ABOVE a tree is higher than the tree.',['True','False'],0],['The shoes are ___ the bed. (down below it)',['under','on','above'],0],['Which word is a preposition?',['between','jump','happy'],0],['The school is ___ the bank and the shop. (in the middle)',['between','behind','on'],0],['Which sentence is correct?',['The cat is on the table.','The cat is at the in table.','The cat on is table the.'],0]],
+ aan:[['Which is correct?',['an hour','a hour'],0],['Which is correct?',['a university','an university'],0],['True or false: We say “an umbrella”.',['True','False'],0],['___ banana',['a','an'],0],['Which is correct?',['an ice cream','a ice cream'],0]],
+ adjectives:[['Odd one out: which word is NOT an adjective?',['soft','table','cold'],1],['True or false: “red” is an adjective.',['True','False'],0],['Which sentence is correct?',['It is a big red ball.','It is a ball big red.','It a is big ball.'],0],['The opposite of “hot” is ___.',['cold','hard','tall'],0],['The opposite of “happy” is ___.',['sad','fast','new'],0]],
+ amisare:[['True or false: “She am happy.” is correct.',['True','False'],1],['Which is correct?',['You are my friend.','You is my friend.','You am my friend.'],0],['Which is correct?',['My brothers are tall.','My brothers is tall.','My brothers am tall.'],0],['“I am” in the short form is ___.',['I’m','I’s','I’re'],0],['Which is correct?',['The cats are sleeping.','The cats is sleeping.'],0]],
+ thisthat:[['True or false: We say “those” for many things far away.',['True','False'],0],['___ shoes are mine. (near me, many)',['These','This','That'],0],['___ is my pencil. (near me, one)',['This','These','Those'],0],['Which is correct?',['That is a star.','Those is a star.'],0],['Many birds in the sky far away: ___ birds.',['Those','This','These'],0]],
+ can:[['True or false: A cat can climb.',['True','False'],0],['Which is correct?',['He can swim.','He cans swim.','He can swims.'],0],['Which is correct?',['I can’t fly.','I not can fly.','I can’t to fly.'],0],['Odd one out: which animal can’t fly?',['eagle','butterfly','elephant'],2],['___ you ride a bike? Yes, I can.',['Can','Do','Are'],0]],
+ pronouns:[['“Lulu and I” = ___',['we','they','he'],0],['The dog = ___',['it','they','we'],0],['True or false: We use “they” for more than one person.',['True','False'],0],['___ am a student. (me)',['I','He','She'],0],['Mum and Dad = ___',['they','we','it'],0]],
+ compare:[['True or false: The opposite of “taller” is “shorter”.',['True','False'],0],['Which is correct?',['A mouse is smaller than a cat.','A mouse is more small than a cat.','A mouse is smallest than a cat.'],0],['The cheetah is the ___ animal.',['fastest','faster','fast'],0],['good → better → ___',['the best','the goodest','the most good'],0],['bad → worse → ___',['the worst','the baddest','the most bad'],0]],
+ longshort:[['True or false: “beautiful” → “beautifuler”.',['True','False'],1],['Which is correct?',['more interesting','interestinger'],0],['happy → ___ (change y to i)',['happier','more happy','happyer'],0],['Which is correct?',['the most expensive','the expensivest','the more expensive'],0],['big → ___ (double the g)',['bigger','biger','more big'],0]],
+ questions:[['___ do you live? In Cairo.',['Where','Who','What'],0],['___ old are you? I’m eight.',['How','What','Who'],0],['True or false: We use “Who” to ask about a person.',['True','False'],0],['___ is your birthday? In May.',['When','Where','Why'],0],['Which is a correct question?',['Where is my bag?','Where my bag is?','Is where my bag?'],0]],
+ ps:[['True or false: “He go to school.” is correct.',['True','False'],1],['She ___ TV after dinner.',['watches','watch','watchs'],0],['Which is correct?',['I don’t like fish.','I doesn’t like fish.','I not like fish.'],0],['___ he like pizza?',['Does','Do','Is'],0],['The sun ___ in the east.',['rises','rise','rising'],0]],
+ pc:[['True or false: “She is run now.” is correct.',['True','False'],1],['Look! It ___.',['is raining','rains','rain'],0],['What are you ___?',['doing','do','does'],0],['They ___ a game now.',['are playing','plays','is playing'],0],['Which is correct?',['I am reading.','I reading.','I am read.'],0]],
+ pp:[['True or false: “I have saw it.” is correct.',['True','False'],1],['She has ___ her homework.',['finished','finish','finishing'],0],['They have ___ to Alexandria. (go)',['gone','went','going'],0],['I have ___ this film before. (see)',['seen','saw','see'],0],['Which is correct?',['He has eaten.','He have eaten.','He has ate.'],0]],
+ ppc:[['True or false: “have been waiting” is for something that started before and continues now.',['True','False'],0],['She ___ been running for an hour.',['has','have','is'],0],['They have been ___ since morning.',['playing','played','play'],0],['How long ___ you been studying?',['have','has','are'],0],['Which is correct?',['It has been raining all day.','It is been raining all day.','It has raining all day.'],0]],
+ pas:[['True or false: The past of “go” is “goed”.',['True','False'],1],['Yesterday I ___ a pizza. (eat)',['ate','eated','eaten'],0],['Which is correct?',['She didn’t go.','She didn’t went.','She not went.'],0],['___ you play football yesterday?',['Did','Do','Does'],0],['Last week we ___ our friends. (visit)',['visited','visit','visits'],0]],
+ pac:[['True or false: “was sleeping” is the past continuous.',['True','False'],0],['I ___ TV when you called.',['was watching','watched','am watching'],0],['They ___ football at 5 o’clock yesterday.',['were playing','was playing','are playing'],0],['While Mum ___, I did my homework.',['was cooking','cooks','cooked'],0],['Which is correct?',['We were laughing.','We was laughing.','We laughing was.'],0]],
+ pap:[['True or false: “had finished” shows an action that ended before another past action.',['True','False'],0],['When I arrived, the film ___.',['had started','has started','starts'],0],['She was sad because she ___ her bag.',['had lost','has lost','lose'],0],['Which is correct?',['They had left.','They has left.','They had leave.'],0],['Before dinner, Sami ___ his homework.',['had done','has done','did had'],0]],
+ papc:[['True or false: “had been waiting” is the past perfect continuous.',['True','False'],0],['She was tired because she ___ all day.',['had been working','has been working','was work'],0],['They ___ for two hours when it started to rain.',['had been playing','have been playing','had played been'],0],['Which is correct?',['He had been sleeping.','He had been sleep.','He had sleeping been.'],0],['The ground was wet because it ___.',['had been raining','has been raining','was rain'],0]],
+ fs:[['True or false: We use “will” to talk about the future.',['True','False'],0],['Which is correct?',['I will go.','I will goes.','I will going.'],0],['Tomorrow it ___ sunny.',['will be','was','is being'],0],['She ___ come to the party. (negative)',['won’t','don’t','not will'],0],['___ you help me tomorrow?',['Will','Did','Are'],0]],
+ fc:[['True or false: “will be flying” is the future continuous.',['True','False'],0],['At 8 o’clock tomorrow, I ___.',['will be sleeping','will sleep be','am sleeping will'],0],['This time tomorrow, they ___ to Cairo.',['will be travelling','will travelled','travelling will'],0],['Which is correct?',['She will be reading.','She will reading.','She will be read.'],0],['Next Friday, we ___ at the beach.',['will be playing','will played','play will'],0]],
+ fp:[['True or false: “will have finished” shows something done before a future time.',['True','False'],0],['By 5 o’clock, I ___ my homework.',['will have finished','will finish have','have will finished'],0],['Which is correct?',['They will have arrived.','They will has arrived.','They will have arrive.'],0],['By tomorrow, she ___ the book.',['will have read','will reading','will has read'],0],['By next year, I ___ ten.',['will have turned','will turn have','will have turn'],0]],
+ fpc:[['True or false: “will have been studying” is the future perfect continuous.',['True','False'],0],['By June, he ___ English for a year.',['will have been learning','will have learn','will be learned'],0],['Next month, we ___ here for five years.',['will have been living','will have live','will be lived'],0],['Which is correct?',['She will have been waiting.','She will has been waiting.','She will have been wait.'],0],['By 6 pm, they ___ for three hours.',['will have been playing','will have playing','will been play'],0]]
+};
+
+/* ---------- Word Families data: [ending, ages, note, 'word|emoji|Arabic;…'] ---------- */
+const WF_RAW = [
+ ['-at',[3,6],'Every word ends with “at”, like cat.','cat|🐱|قطة;hat|🎩|قبعة;bat|🦇|خفاش;mat|🧶|سجادة صغيرة;rat|🐀|جرذ;sat||جلس;fat||سمين'],
+ ['-an',[3,6],'Every word ends with “an”, like can.','can|🥫|علبة;fan|🌀|مروحة;man|👨|رجل;pan|🍳|مقلاة;van|🚐|شاحنة صغيرة;ran|🏃|ركض'],
+ ['-ap',[3,6],'Every word ends with “ap”, like cap.','cap|🧢|كاب;map|🗺️|خريطة;nap|😴|قيلولة;tap|🚰|حنفية;clap|👏|يصفّق;trap||فخّ'],
+ ['-ad',[3,6],'Every word ends with “ad”, like dad.','dad|👨‍👧|أبي;sad|😢|حزين;mad|😠|غاضب;bad|👎|سيّئ;pad|📓|دفتر;glad|😊|سعيد'],
+ ['-ed',[3,6],'These words rhyme with “bed”.','bed|🛏️|سرير;red|🔴|أحمر;fed||أطعم;sled|🛷|مزلجة;shed|🏚️|سقيفة;led||قاد'],
+ ['-en',[3,6],'Every word ends with “en”, like hen.','hen|🐔|دجاجة;pen|🖊️|قلم;ten|🔟|عشرة;men|👬|رجال;den||عرين'],
+ ['-et',[3,6],'Every word ends with “et”, like pet.','pet|🐶|حيوان أليف;net|🥅|شبكة;wet|💧|مبلل;jet|✈️|طائرة نفاثة;vet|🩺|طبيب بيطري;set||مجموعة'],
+ ['-ig',[3,6],'Every word ends with “ig”, like pig.','pig|🐷|خنزير;big|🐘|كبير;dig|⛏️|يحفر;wig||شعر مستعار;fig||تين'],
+ ['-in',[3,6],'Every word ends with “in”, like pin.','pin|📌|دبوس;fin|🦈|زعنفة;win|🏆|يفوز;bin|🗑️|سلة مهملات;chin||ذقن;twin|👯|توأم'],
+ ['-op',[3,6],'Every word ends with “op”, like hop.','hop|🐇|يقفز;top|🔝|قمة;mop|🧹|ممسحة;pop|🍿|فرقعة;stop|🛑|قف;shop|🛍️|متجر;drop|💧|قطرة'],
+ ['-ot',[3,6],'Every word ends with “ot”, like hot.','hot|🔥|ساخن;pot|🍲|قدر;dot|⚫|نقطة;cot||سرير صغير;spot||بقعة;knot||عقدة'],
+ ['-ug',[3,6],'Every word ends with “ug”, like bug.','bug|🐛|حشرة;rug||سجادة;hug|🤗|عناق;mug|☕|كوب;jug|🏺|إبريق;plug|🔌|قابس'],
+ ['-un',[3,6],'Every word ends with “un”, like sun.','sun|☀️|شمس;run|🏃|يجري;fun|🎉|مرح;bun|🍞|كعكة صغيرة;spun||دار'],
+ ['-ut',[3,6],'Every word ends with “ut”, like cut.','cut|✂️|يقص;nut|🥜|جوزة;hut||كوخ;but||لكن;shut|🚪|يغلق'],
+ ['-ack',[5,8],'Every word ends with “ack”, like back.','back|🔙|ظهر;black|⚫|أسود;pack|🎒|يحزم;snack|🍪|وجبة خفيفة;track|🛤️|مسار;quack|🦆|بطة تصوّت'],
+ ['-ash',[5,8],'Every word ends with “ash”, like cash.','cash|💵|نقود;dash|💨|يندفع;flash|⚡|وميض;splash|💦|يرشّ;trash|🗑️|قمامة;crash|💥|يصطدم'],
+ ['-ell',[5,8],'Every word ends with “ell”, like bell.','bell|🔔|جرس;shell|🐚|صدفة;well||بئر;tell||يخبر;sell||يبيع;smell|👃|رائحة'],
+ ['-est',[5,8],'Every word ends with “est”, like nest.','nest|🐦|عش;best|🥇|الأفضل;rest|😴|راحة;test|📝|اختبار;vest|🦺|سترة;west|🧭|الغرب'],
+ ['-ick',[5,8],'Every word ends with “ick”, like sick.','sick|🤒|مريض;kick|🦵|يركل;stick|🪵|عصا;brick|🧱|طوبة;quick|⚡|سريع;lick|👅|يلعق;trick|🎩|خدعة'],
+ ['-ill',[5,8],'Every word ends with “ill”, like hill.','hill|⛰️|تل;pill|💊|حبة دواء;fill||يملأ;bill|🧾|فاتورة;drill||مثقاب;spill||ينسكب'],
+ ['-ock',[5,8],'Every word ends with “ock”, like clock. The k in “knock” is silent.','clock|🕐|ساعة;sock|🧦|جورب;rock||صخرة;lock|🔒|قفل;block|🧱|مكعب;knock|🚪|يطرق'],
+ ['-ake',[5,8],'The “a” says its name: “ayk”, like cake.','cake|🎂|كعكة;lake|🏞️|بحيرة;snake|🐍|ثعبان;make|🛠️|يصنع;bake|🧁|يخبز;shake||يهزّ'],
+ ['-ame',[5,8],'The “a” says its name: “aym”, like game.','game|🎮|لعبة;name|🏷️|اسم;same||نفس;came||جاء;flame|🔥|لهب;frame|🖼️|إطار'],
+ ['-ate',[5,8],'The “a” says its name: “ayt”, like gate.','gate|🚪|بوابة;plate|🍽️|طبق;late|⏰|متأخر;date|📅|تاريخ;skate|⛸️|يتزلج;crate|📦|صندوق'],
+ ['-ay',[5,8],'Sounds like “ay”, like day.','day|☀️|يوم;play|🎲|يلعب;say|💬|يقول;way|🛣️|طريق;stay|🏠|يبقى;tray|🍱|صينية;spray|💦|رذاذ'],
+ ['-ine',[5,8],'The “i” says its name: “ine”, like nine.','line|📏|خط;nine|9️⃣|تسعة;pine|🌲|صنوبر;vine|🍇|كرمة;shine|🌟|يلمع;fine|👌|بخير'],
+ ['-ing',[5,8],'End with the “ng” sound, like king.','king|🤴|ملك;ring|💍|خاتم;sing|🎤|يغنّي;wing|🪶|جناح;swing|🎠|أرجوحة;spring|🌸|الربيع'],
+ ['-ink',[5,8],'End with the “nk” sound, like pink.','pink|💗|وردي;sink|🚰|حوض;drink|🥤|يشرب;think|🤔|يفكّر;wink|😉|يغمز;blink|👁️|يرمش'],
+ ['-all',[5,8],'Sounds like “awl”, like ball.','ball|⚽|كرة;wall|🧱|جدار;tall|🦒|طويل;fall|🍂|يسقط;call|📞|يتصل;small|🐭|صغير;mall|🏬|مركز تسوق'],
+ ['-ar',[5,8],'Sounds like “ahr”, like car.','car|🚗|سيارة;star|⭐|نجمة;jar|🍯|برطمان;far||بعيد;bar|🍫|لوح'],
+ ['-ook',[5,8],'A short “oo” sound, like book.','book|📖|كتاب;look|👀|ينظر;cook|👩‍🍳|يطبخ;hook||خطّاف;took||أخذ'],
+ ['-oon',[5,8],'A long “oo” sound, like moon.','moon|🌙|قمر;spoon|🥄|ملعقة;balloon|🎈|بالون;noon|🕛|الظهيرة;soon||قريبًا;raccoon|🦝|راكون'],
+ ['-ice',[5,8],'Sounds like “ise”, like rice.','rice|🍚|أرز;mice|🐭|فئران;nice|👍|لطيف;dice|🎲|نرد;slice|🍕|شريحة;twice||مرتين'],
+ ['-ight',[9,12],'The letters “gh” are silent! -ight sounds like “ite”: light = lite.','light|💡|ضوء;night|🌙|ليل;right|✅|صحيح;fight|🥊|قتال;bright|✨|ساطع;flight|✈️|رحلة جوية;tight||ضيّق'],
+ ['-ound',[9,12],'Sounds like “ownd”, like sound.','sound|🔊|صوت;round|⭕|مستدير;found||وجد;ground|🌍|أرض;hound|🐕|كلب صيد;pound|💷|جنيه'],
+ ['-oat',[9,12],'Sounds like “oht”, like boat.','boat|⛵|قارب;coat|🧥|معطف;goat|🐐|ماعز;float||يطفو;throat||حلق'],
+ ['-ail',[9,12],'Sounds like “ale”, like tail.','nail|💅|ظفر;tail|🐕|ذيل;mail|📬|بريد;snail|🐌|حلزون;sail|⛵|يبحر;pail|🪣|دلو'],
+ ['-ain',[9,12],'Sounds like “ane”, like rain.','rain|🌧️|مطر;train|🚂|قطار;brain|🧠|دماغ;chain|⛓️|سلسلة;pain|🤕|ألم;grain|🌾|حبوب'],
+ ['-ent',[9,12],'Every word ends with “ent”, like tent.','tent|⛺|خيمة;bent||منحنٍ;sent||أرسل;went||ذهب;rent||إيجار;dent||انبعاج']
+];
+
+/* ---------- Bonus round (after each lesson quiz) ---------- */
+function openBonus(id, title){
+  Q.id = id; Q.title = title; Q.i = 0; Q.score = 0; Q.results = []; Q.bonus = true;
+  Q.items = QUIZ_EXTRA[id].map(([q, opts, ans]) => ({q, ans: opts[ans], opts: shuffle(opts)}));
+  $('#qTitle').textContent = 'Bonus round: ' + title;
+  openModal('quizModal');
+  renderQ();
+}
+const _openQuiz = openQuiz;
+openQuiz = function(id, title){ Q.bonus = false; _openQuiz(id, title); };
+const _endQ = endQ;
+endQ = function(){
+  if (!Q.bonus) {
+    _endQ();
+    if (QUIZ_EXTRA[Q.id]) {
+      const a = document.querySelector('#qz .qend .actions');
+      if (a) {
+        const b = document.createElement('button'); b.className = 'rbtn bonusbtn'; b.id = 'qBonus'; b.textContent = '🎲 Bonus round';
+        a.insertBefore(b, a.lastElementChild);
+        b.onclick = () => { closeModal('quizModal'); openBonus(Q.id, Q.title); };
+      }
+    }
+    return;
+  }
+  const s = Q.score, n = Q.items.length;
+  const msg = s === n ? 'Perfect bonus round! 🌟' : s >= 4 ? 'Great job! 👏' : 'Nice try! Have another go.';
+  $('#qz').innerHTML = `<div class="qend">
+    <div class="rate" aria-hidden="true">${s >= 4 ? '🎲⭐' : '🎲'}</div>
+    <div class="score">${s} / ${n}</div>
+    <p class="qtext" style="font-size:1.5rem">${msg}</p>
+    ${s >= 4 ? '' : '<p style="margin:0;font-weight:700;color:var(--ink-2)">Get 4 or more right to win a star.</p>'}
+    <div class="actions" style="justify-content:center"><button class="rbtn" id="qAgain">↺ Try again</button><button class="rbtn solid" data-close="quizModal">Done</button></div>
+  </div>`;
+  $('#qAgain').onclick = () => { closeModal('quizModal'); openBonus(Q.id, Q.title); };
+  speak(`You got ${s} out of ${n}. ${msg.replace(/[^\w ! .]/g, '')}`, null);
+  if (s >= 4) award('bonus-' + Q.id);
+};
+
+/* ---------- Word Families ---------- */
+const WFS = WF_RAW.map(([k, ages, note, list], n) => {
+  const end = k.slice(1);
+  return {k, end, ages, note, n, w: list.split(';').map(s => { const [w, e, a] = s.split('|'); return {w, e: e || '', a: a || '', on: w.slice(0, w.length - end.length)}; })};
+});
+const WF_ALL = new Set(WFS.flatMap(f => f.w.map(x => x.w)));
+const WF_ONS = ['b','c','d','f','g','h','j','l','m','n','p','r','s','t','w','sh','ch','st','tr','fl','br','cl','gr','pl'];
+const WF_COLS = ['#FFE066','#FFB3C1','#B8F2E6','#C9B8FF','#FFC09F','#A0E7A0','#BDE0FE'];
+const WF_MODES = [['learn','📖','Learn'],['sort','🧩','Sort'],['miss','🔤','Missing letters'],['listen','👂','Listen & pick'],['odd','🕵️','Odd one out'],['build','🏗️','Build it']];
+const WF = {cur:0, mode:'learn', items:[], i:0, score:0, done:false, miss:new Set(), lock:false, tok:0};
+const wfFam = () => WFS[WF.cur];
+const wfStars = f => WF_MODES.slice(1).filter(m => earned.has(`wf-${f.end}-${m[0]}`)).length;
+const wfOthers = f => WFS.filter(o => o !== f && !o.w.some(x => x.w.endsWith(f.end)) && !f.w.some(x => x.w.endsWith(o.end)));
+
+function renderWFPick(){
+  $('#wfPick').innerHTML = WFS.map((f, n) => { const s = wfStars(f);
+    return `<button class="wfk${fits(f.ages) ? '' : ' dim'}" style="--c:${WF_COLS[n % WF_COLS.length]}" data-wf="${n}" aria-pressed="${n === WF.cur}"><b>${f.k}</b><small>${f.w.length} words${s ? ' · ⭐' + s : ''}</small></button>`; }).join('');
+}
+function renderWF(){
+  renderWFPick();
+  const f = wfFam();
+  $('#wfPanel').innerHTML = `
+    <div class="wfhead">
+      <div class="wfbig" style="--c:${WF_COLS[f.n % WF_COLS.length]}">${f.k}</div>
+      <div style="min-width:0;flex:1">
+        <p class="ph" style="margin:0">The ${f.k} family</p>
+        <p class="pnote" style="margin:0 0 8px">${esc(f.note)}</p>
+        <div class="lrbtns">
+          <button class="rbtn" style="background:var(--ocean);color:#fff" data-hearfam>🔊 Hear the family</button>
+          <div class="speed" role="group" aria-label="Speaking speed"><button data-wrate=".6" aria-pressed="${pRate < .8}">🐢 Slow</button><button data-wrate=".85" aria-pressed="${pRate >= .8}">🐇 Normal</button></div>
+        </div>
+      </div>
+    </div>
+    <div class="subtabs">${WF_MODES.map(m => `<button data-wm="${m[0]}" aria-pressed="${WF.mode === m[0]}">${m[1]} ${m[2]}${m[0] !== 'learn' && earned.has(`wf-${f.end}-${m[0]}`) ? ' ⭐' : ''}</button>`).join('')}</div>
+    <div id="wfArea"></div>`;
+  renderWFArea();
+}
+function renderWFArea(){
+  const f = wfFam(), area = $('#wfArea'); if (!area) return;
+  if (WF.mode === 'learn') {
+    area.innerHTML = `<p class="pnote">Tap a word to hear it. Tap 🔤 to hear it spelled letter by letter.</p><div class="wfcards">${f.w.map((x, k) => `<div class="wfcard"><button class="wfsay" data-wi="${k}"><span class="em" aria-hidden="true">${x.e || '🔤'}</span><span class="w">${esc(x.on)}<span class="e">${f.end}</span></span><span class="ar" lang="ar">${esc(x.a)}</span></button><button class="ibtn" data-sp="${k}" aria-label="Spell ${x.w}">🔤</button></div>`).join('')}</div>
+      <p class="pnote" style="margin-top:14px">Ready to practise? Try <b>Sort</b>, <b>Missing letters</b>, <b>Listen &amp; pick</b>, <b>Odd one out</b> or <b>Build it</b> above. Every game can win you a ⭐!</p>`;
+    return;
+  }
+  if (!WF.items.length) wfStart();
+  if (WF.done) {
+    const won = earned.has(`wf-${f.end}-${WF.mode}`);
+    area.innerHTML = `<div class="gdone"><div class="big" aria-hidden="true">🏆</div><p class="ph">You got ${WF.score} out of ${WF.items.length}!</p><p class="pnote" style="margin:0">${won ? '⭐ You have the star for this game!' : 'Get almost all of them right the first time to win a star.'}</p><div class="lrbtns" style="justify-content:center"><button class="rbtn solid" data-wagain>↺ Play again</button><button class="rbtn" data-wnext>Next family ▶</button></div></div>`;
+    return;
+  }
+  const it = WF.items[WF.i], m = WF.mode;
+  if (m === 'sort') {
+    const o = WF.other;
+    area.innerHTML = `<p class="pnote" style="text-align:center">Drag each word to its family. You can also tap a word, then tap its box.</p>
+      <div class="buckets">${[f, o].map(g => `<div class="drop bucket" data-k="${g.end}" aria-label="${g.k} family"><span class="bk">${g.k}</span><span class="bw"></span></div>`).join('')}</div>
+      <div class="tray" id="wfTray">${WF.items.map(t => `<button class="tile" data-w="${esc(t.w)}" data-k="${t.k}">${esc(t.w)}</button>`).join('')}</div>`;
+    return;
+  }
+  const clue = x => `<div class="wfclue">${x.e ? `<span aria-hidden="true">${x.e}</span>` : ''}<span class="ar" lang="ar">${esc(x.a)}</span></div>`;
+  if (m === 'miss') {
+    area.innerHTML = `${dots(WF.items.length, WF.i)}<p class="pnote" style="text-align:center">Find the missing letters to finish the word.</p>${clue(it.x)}
+      <div class="wfword"><span class="gap" id="wfGap">?</span><span class="e">${f.end}</span></div>
+      <div class="lrbtns" style="justify-content:center;margin-bottom:12px"><button class="rbtn" data-wsay="${esc(it.x.w)}">🔊 Hear it</button></div>
+      <div class="choices">${it.opts.map(o => `<button data-wo="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
+  } else if (m === 'listen') {
+    area.innerHTML = `${dots(WF.items.length, WF.i)}<p class="pnote" style="text-align:center">Listen. Which word do you hear?</p>
+      <div class="lrbtns" style="justify-content:center;margin:8px 0 14px"><button class="rbtn solid" style="font-size:1.3rem" data-wsay="${esc(it.x.w)}">🔊 Play the word</button></div>
+      <div class="choices">${it.opts.map(o => `<button data-wo="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
+    setTimeout(() => { if (WF.mode === 'listen' && WF.items[WF.i] === it && !WF.done) sayP(it.x.w); }, 300);
+  } else if (m === 'odd') {
+    area.innerHTML = `${dots(WF.items.length, WF.i)}<p class="prompt" style="text-align:center">Which word is <u>not</u> in the <b>${f.k}</b> family?</p>
+      <div class="choices">${it.opts.map(o => `<button data-wo="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
+  } else if (m === 'build') {
+    area.innerHTML = `${dots(WF.items.length, WF.i)}<p class="pnote" style="text-align:center">Drag the first letters to the box to build the word.</p>${clue(it.x)}
+      <div class="wfword"><span class="drop" id="wfSlot">&nbsp;</span><span class="e">${f.end}</span></div>
+      <div class="tray">${it.opts.map(o => `<button class="tile" data-on="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
+  }
+}
+function wfStart(){
+  const f = wfFam(), m = WF.mode;
+  WF.i = 0; WF.score = 0; WF.done = false; WF.miss = new Set(); WF.lock = false;
+  if (m === 'sort') {
+    const o = pick(wfOthers(f)); WF.other = o;
+    WF.items = shuffle([...shuffle(f.w).slice(0, 3).map(x => ({w: x.w, k: f.end})), ...shuffle(o.w).slice(0, 3).map(x => ({w: x.w, k: o.end}))]);
+  } else if (m === 'miss' || m === 'build') {
+    WF.items = shuffle(f.w.filter(x => x.on)).slice(0, 5).map(x => ({x, opts: shuffle([x.on, ...shuffle(WF_ONS.filter(o => o !== x.on && !WF_ALL.has(o + f.end))).slice(0, 2)])}));
+  } else if (m === 'listen') {
+    WF.items = shuffle(f.w).slice(0, 5).map(x => ({x, opts: shuffle([x.w, ...shuffle(f.w.filter(y => y !== x)).slice(0, 2).map(y => y.w)])}));
+  } else if (m === 'odd') {
+    WF.items = Array.from({length: 5}, () => { const bad = pick(pick(wfOthers(f)).w); return {ans: bad.w, opts: shuffle([bad.w, ...shuffle(f.w).slice(0, 3).map(x => x.w)])}; });
+  }
+}
+function wfFinish(){
+  const f = wfFam();
+  if (WF.score >= WF.items.length - 1 && award(`wf-${f.end}-${WF.mode}`)) { renderWFPick(); }
+  const sub = document.querySelector(`#wfPanel [data-wm="${WF.mode}"]`);
+  if (sub && earned.has(`wf-${f.end}-${WF.mode}`) && !sub.textContent.includes('⭐')) sub.textContent += ' ⭐';
+}
+function wfNextQ(tok){
+  if (tok !== WF.tok) return;
+  WF.lock = false; WF.i++;
+  if (WF.i >= WF.items.length) { WF.done = true; wfFinish(); }
+  renderWFArea();
+}
+function wfPick(btn){
+  if (WF.lock) return;
+  const it = WF.items[WF.i], v = btn.dataset.wo, m = WF.mode;
+  const ok = m === 'miss' ? v === it.x.on : m === 'listen' ? v === it.x.w : v === it.ans;
+  if (!ok) { btn.disabled = true; btn.classList.remove('wrong'); void btn.offsetWidth; btn.classList.add('wrong'); WF.miss.add(WF.i); reward(false); return; }
+  WF.lock = true; btn.classList.add('right');
+  document.querySelectorAll('#wfArea .choices button').forEach(b => b.disabled = true);
+  if (!WF.miss.has(WF.i)) WF.score++;
+  if (m === 'miss') { const g = $('#wfGap'); g.textContent = it.x.on; g.classList.add('on'); }
+  sayP(m === 'odd' ? it.ans : it.x.w); reward(true);
+  const t = WF.tok; setTimeout(() => wfNextQ(t), 1700);
+}
+function wfBuildDrop(tile, slot){
+  if (WF.lock || !slot) return;
+  const it = WF.items[WF.i];
+  if (tile.dataset.on === it.x.on) {
+    WF.lock = true; slot.textContent = it.x.on; slot.classList.add('filled'); tile.remove();
+    if (!WF.miss.has(WF.i)) WF.score++;
+    sayP(it.x.w); reward(true);
+    const t = WF.tok; setTimeout(() => wfNextQ(t), 1700);
+  } else { shake(tile); WF.miss.add(WF.i); reward(false); }
+}
+function wfSortDrop(tile, zone){
+  const w = tile.dataset.w;
+  if (tile.dataset.k === zone.dataset.k) {
+    zone.querySelector('.bw').insertAdjacentHTML('beforeend', `<span>${esc(w)}</span>`);
+    tile.remove();
+    if (!WF.miss.has(w)) WF.score++;
+    sayP(w); reward(true);
+    if (!document.querySelector('#wfTray .tile')) { const t = WF.tok; setTimeout(() => { if (t !== WF.tok) return; WF.done = true; wfFinish(); renderWFArea(); }, 1500); }
+  } else { shake(tile); WF.miss.add(w); reward(false); }
+}
+enableDrag($('#wfPanel'),
+  (tile, zone) => { if (WF.mode === 'build') wfBuildDrop(tile, zone); else if (WF.mode === 'sort') wfSortDrop(tile, zone); },
+  tile => {
+    if (WF.mode === 'build') { wfBuildDrop(tile, $('#wfSlot')); return; }
+    if (pickedTile === tile) { tile.classList.remove('picked'); pickedTile = null; return; }
+    if (pickedTile) pickedTile.classList.remove('picked'); pickedTile = tile; tile.classList.add('picked');
+  });
+$('#families').addEventListener('click', e => {
+  const t = e.target; let b;
+  if ((b = t.closest('[data-wf]'))) { WF.cur = +b.dataset.wf; WF.mode = 'learn'; WF.items = []; WF.tok++; renderWF(); $('#wfPanel').scrollIntoView({behavior: 'smooth', block: 'start'}); }
+  else if ((b = t.closest('[data-wm]'))) { WF.mode = b.dataset.wm; WF.items = []; WF.done = false; WF.tok++; renderWF(); }
+  else if ((b = t.closest('[data-wi]'))) { b.classList.add('hit'); setTimeout(() => b.classList.remove('hit'), 500); sayP(wfFam().w[+b.dataset.wi].w); }
+  else if ((b = t.closest('[data-sp]'))) { const w = wfFam().w[+b.dataset.sp].w; sayP(w.split('').join(', ') + '. ' + w); }
+  else if (t.closest('[data-hearfam]')) { sayP(wfFam().w.map(x => x.w).join(', ')); }
+  else if ((b = t.closest('[data-wsay]'))) { sayP(b.dataset.wsay); }
+  else if ((b = t.closest('[data-wo]'))) { wfPick(b); }
+  else if (t.closest('[data-wagain]')) { WF.items = []; WF.tok++; renderWFArea(); }
+  else if (t.closest('[data-wnext]')) { WF.cur = (WF.cur + 1) % WFS.length; WF.mode = 'learn'; WF.items = []; WF.tok++; renderWF(); }
+  else if ((b = t.closest('[data-wrate]'))) { pRate = +b.dataset.wrate; document.querySelectorAll('[data-wrate]').forEach(x => x.setAttribute('aria-pressed', x === b)); renderPhonics(); }
+});
+
+/* ---------- Quiz Lab (mixed question types) ---------- */
+const LAB_ODD = [['apple','banana','orange','chair'],['dog','cat','horse','table'],['red','blue','green','run'],['Monday','Friday','Sunday','April'],['happy','sad','angry','jump'],['car','bus','train','pencil'],['mother','father','sister','teacher'],['one','two','three','red'],['book','pen','ruler','banana'],['swim','run','jump','blue'],['eye','ear','nose','shoe'],['milk','juice','water','bread'],['I','you','he','apple'],['in','on','under','happy'],['sun','moon','star','fish'],['winter','summer','spring','Monday'],['shirt','socks','hat','spoon'],['kitchen','bedroom','bathroom','tree']];
+const LAB_TF = [['A fish can fly.',0],['The sun is hot.',1],['“She go to school” is correct.',0],['“He goes to school” is correct.',1],['We say “an apple”.',1],['We say “a hour”.',0],['Cats are bigger than elephants.',0],['Monday comes after Sunday.',1],['There are seven days in a week.',1],['“Children” is the plural of “child”.',1],['The past of “go” is “goed”.',0],['Ice is hot.',0],['“Teacher” is a noun.',1],['A triangle has four sides.',0],['The opposite of “big” is “small”.',1],['“Is” goes with “I”.',0],['“Are” goes with “they”.',1],['Winter is usually cold.',1],['We use “will” to talk about the future.',1],['A rabbit has four wings.',0],['“Run” is a verb.',1],['“Happy” is a verb.',0]];
+const LAB_ORD = ['The cat is on the mat.','I like to eat apples.','She is playing in the garden.','We went to school yesterday.','My brother has a red ball.','They will visit Cairo tomorrow.','Can you help me please?','He drinks milk every morning.','What is your name?','Lulu has finished her homework.','The birds are singing in the tree.','I am eight years old.'];
+const LAB_SP = [['🍎','apple','appel','aple'],['🐘','elephant','elefant','elephent'],['🏫','school','scool','shool'],['🌈','rainbow','rainbo','ranebow'],['🐟','fish','fich','phish'],['🦒','giraffe','girafe','jiraffe'],['🚌','bus','buss','bas'],['🧒','friend','freind','frend'],['🌙','moon','mone','muun'],['🚂','train','trane','trian'],['🖊️','pencil','pensil','pencel'],['🍌','banana','bananna','benana'],['📖','book','buk','boock'],['🐱','cat','kat','catt'],['👁️','eye','ey','eey'],['🏠','house','hous','howse'],['🥛','milk','melk','millk'],['🦁','lion','lyon','liion']];
+const LAB_LS = [['ship','sheep','sip'],['bed','bad','bid'],['cat','cut','kit'],['pen','pan','pin'],['three','tree','free'],['bird','bed','bread'],['hat','hot','hit'],['full','fool','fill'],['bat','bet','but'],['sing','sink','sin'],['ball','bell','bull'],['cap','cup','cab'],['rice','race','rise'],['leave','live','love'],['chair','share','cheer']];
+const LAB_MODES = [['mix','🎲','Mix'],['odd','🕵️','Odd one out'],['tf','✅','True or false'],['order','🔀','Word order'],['spell','✏️','Spelling'],['listen','👂','Listen'],['ar','🌍','Meaning']];
+const LAB_TAG = {odd:'🕵️ Odd one out', tf:'✅ True or false', order:'🔀 Word order', spell:'✏️ Spelling', listen:'👂 Listen', ar:'🌍 Meaning'};
+const LAB_GEN = {
+  odd: n => shuffle(LAB_ODD).slice(0, n).map(s => ({t:'odd', q:'Which word does NOT belong with the others?', opts: shuffle(s), ans: s[3]})),
+  tf: n => shuffle(LAB_TF).slice(0, n).map(([s, b]) => ({t:'tf', q:'True or false?', stmt: s, opts:['True','False'], ans: b ? 'True' : 'False'})),
+  order: n => shuffle(LAB_ORD).slice(0, n).map(s => ({t:'order', q:'Put the words in the right order.', words: shuffle(s.split(' ')), ans: s})),
+  spell: n => shuffle(LAB_SP).slice(0, n).map(([e, a, b, c]) => ({t:'spell', q:'Which spelling is correct?', em: e, opts: shuffle([a, b, c]), ans: a, say: a})),
+  listen: n => shuffle(LAB_LS).slice(0, n).map(([w, a, b]) => ({t:'listen', q:'Listen. Which word do you hear?', say: w, opts: shuffle([w, a, b]), ans: w})),
+  ar: n => { const all = WFS.flatMap(f => f.w); return shuffle(all.filter(x => x.a)).slice(0, n).map(x => ({t:'ar', q:`What does “${x.a}” mean in English?`, em: x.e, opts: shuffle([x.w, ...shuffle(all.filter(y => y.w !== x.w)).slice(0, 2).map(y => y.w)]), ans: x.w, say: x.w})); }
+};
+const LAB = {mode:'mix', items:[], i:0, score:0, done:false, ord:[], lock:false, tok:0};
+function labStart(){
+  LAB.i = 0; LAB.score = 0; LAB.done = false; LAB.ord = []; LAB.lock = false;
+  if (LAB.mode === 'mix') {
+    const types = Object.keys(LAB_GEN), cnt = {}; for (let k = 0; k < 10; k++) { const t = types[k % types.length]; cnt[t] = (cnt[t] || 0) + 1; }
+    LAB.items = shuffle(types.flatMap(t => LAB_GEN[t](cnt[t] || 0)));
+  } else LAB.items = LAB_GEN[LAB.mode](10);
+}
+function renderLab(){
+  if (!LAB.items.length) labStart();
+  const head = `<p class="ph">Quiz Lab 🧠</p><p class="pnote">Different kinds of questions: odd one out, true or false, word order, spelling, listening and meanings. 10 questions in every round.</p>
+    <div class="subtabs">${LAB_MODES.map(m => `<button data-lm="${m[0]}" aria-pressed="${LAB.mode === m[0]}">${m[1]} ${m[2]}</button>`).join('')}</div>`;
+  const box = $('#panelLab');
+  if (LAB.done) {
+    const won = earned.has('lab-' + LAB.mode);
+    box.innerHTML = head + `<div class="gdone"><div class="big" aria-hidden="true">🏆</div><p class="ph">You got ${LAB.score} out of ${LAB.items.length}!</p><p class="pnote" style="margin:0">${won ? '⭐ You have the star for this game!' : 'Get 7 or more right the first time to win a star.'}</p><button class="rbtn solid" data-lagain>↺ New round</button></div>`;
+    return;
+  }
+  const it = LAB.items[LAB.i];
+  let body = `${dots(LAB.items.length, LAB.i)}<span class="labtag">${LAB_TAG[it.t]}</span><p class="prompt" style="margin-bottom:6px">${esc(it.q)}</p>`;
+  if (it.t === 'tf') body += `<p class="labstmt">${esc(it.stmt)}</p>`;
+  if (it.em) body += `<div class="gscene"><span class="bigem" aria-hidden="true">${it.em}</span></div>`;
+  if (it.t === 'listen') body += `<div class="lrbtns" style="justify-content:center;margin:8px 0 14px"><button class="rbtn solid" style="font-size:1.3rem" data-lsay="${esc(it.say)}">🔊 Play the word</button></div>`;
+  if (it.t === 'order') {
+    body += `<div class="ordans" id="labAns">${LAB.ord.map((wi, j) => `<button class="ordbtn" data-lrem="${j}">${esc(it.words[wi])}</button>`).join('') || '<span style="color:var(--ink-2);font-weight:800">Tap the words below…</span>'}</div>
+      <div class="tray">${it.words.map((w, wi) => LAB.ord.includes(wi) ? '' : `<button class="ordbtn" data-ladd="${wi}">${esc(w)}</button>`).join('')}</div>
+      <div class="lrbtns" style="justify-content:center;margin-top:12px"><button class="rbtn solid" data-lcheck>✅ Check</button><button class="rbtn" data-lclear>↺ Clear</button></div>`;
+  } else body += `<div class="choices">${it.opts.map(o => `<button data-lo="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
+  box.innerHTML = head + body;
+  if (it.t === 'listen') setTimeout(() => { if (LAB.items[LAB.i] === it && !LAB.done && curTab === 'lab') sayP(it.say); }, 300);
+}
+function labCorrect(it, say){
+  LAB.lock = true; if (!it.missed) LAB.score++;
+  sayP(say || it.ans); reward(true);
+  const t = LAB.tok;
+  setTimeout(() => {
+    if (t !== LAB.tok) return;
+    LAB.lock = false; LAB.i++; LAB.ord = [];
+    if (LAB.i >= LAB.items.length) { LAB.done = true; if (LAB.score >= 7) award('lab-' + LAB.mode); }
+    renderLab();
+  }, 1700);
+}
+$('#panelLab').addEventListener('click', e => {
+  const t = e.target; let b; const it = LAB.items[LAB.i];
+  if ((b = t.closest('[data-lm]'))) { LAB.mode = b.dataset.lm; LAB.items = []; LAB.tok++; renderLab(); return; }
+  if (t.closest('[data-lagain]')) { LAB.items = []; LAB.tok++; renderLab(); return; }
+  if ((b = t.closest('[data-lsay]'))) { sayP(b.dataset.lsay); return; }
+  if (LAB.lock || LAB.done || !it) return;
+  if ((b = t.closest('[data-lo]'))) {
+    if (b.dataset.lo === it.ans) {
+      b.classList.add('right'); document.querySelectorAll('#panelLab .choices button').forEach(x => x.disabled = true);
+      labCorrect(it, it.t === 'tf' ? null : it.ans);
+    } else { b.disabled = true; b.classList.remove('wrong'); void b.offsetWidth; b.classList.add('wrong'); it.missed = true; reward(false); }
+  } else if ((b = t.closest('[data-ladd]'))) { LAB.ord.push(+b.dataset.ladd); renderLab(); }
+  else if ((b = t.closest('[data-lrem]'))) { LAB.ord.splice(+b.dataset.lrem, 1); renderLab(); }
+  else if (t.closest('[data-lclear]')) { LAB.ord = []; renderLab(); }
+  else if (t.closest('[data-lcheck]')) {
+    if (LAB.ord.length < it.words.length) { toast('Use all the words first 🙂'); return; }
+    if (LAB.ord.map(wi => it.words[wi]).join(' ') === it.ans) labCorrect(it, it.ans);
+    else { it.missed = true; reward(false); LAB.ord = []; renderLab(); }
+  }
+});
+const _applyBand = applyBand;
+applyBand = function(){ _applyBand(); renderWFPick(); };
+
+
+/* ---------- Prefixes & Suffixes (simple, for kids) ---------- */
+const AFF_RAW = [
+ ['pre','un-','not / the opposite','عكس الكلمة (ليس)',[5,12],'happy>unhappy>😢;kind>unkind>😠;lock>unlock>🔓;tie>untie>🎀'],
+ ['pre','re-','again','مرة أخرى',[5,12],'play>replay>🔁;write>rewrite>✍️;fill>refill>🥤;build>rebuild>🏗️'],
+ ['pre','dis-','not / the opposite','عكس / ضد',[6,12],'like>dislike>👎;agree>disagree>🙅;appear>disappear>💨;obey>disobey>🚫'],
+ ['pre','pre-','before','قبل',[6,12],'school>preschool>🏫;heat>preheat>♨️;view>preview>👀;pay>prepay>💳'],
+ ['suf','-s','more than one','أكثر من واحد (جمع)',[3,12],'cat>cats>🐱🐱;dog>dogs>🐶🐶;book>books>📚;star>stars>⭐'],
+ ['suf','-ed','it happened in the past','حدث في الماضي',[5,12],'jump>jumped>🦘;walk>walked>🚶;play>played>⚽;clean>cleaned>🧹'],
+ ['suf','-ing','it is happening now','يحدث الآن',[4,12],'jump>jumping>🦘;sing>singing>🎤;eat>eating>🍽️;read>reading>📖'],
+ ['suf','-er','a person who does it','الشخص الذي يفعل',[6,12],'teach>teacher>👩‍🏫;sing>singer>🎤;paint>painter>🎨;play>player>⚽'],
+ ['suf','-er','more (than)','أكثر (مقارنة)',[6,12],'tall>taller>🦒;fast>faster>🐆;small>smaller>🐭;long>longer>📏'],
+ ['suf','-est','the most','الأكثر',[6,12],'tall>tallest>🦒;fast>fastest>🐆;small>smallest>🐭;long>longest>📏'],
+ ['suf','-ful','full of','مليء بـ',[6,12],'help>helpful>🤝;color>colorful>🌈;joy>joyful>😄;care>careful>⚠️'],
+ ['suf','-less','without','بدون',[6,12],'care>careless>🙈;home>homeless>🏚️;hope>hopeless>😞;fear>fearless>🦁'],
+ ['suf','-ly','how something is done','كيف يُفعل الشيء',[6,12],'slow>slowly>🐢;quick>quickly>⚡;loud>loudly>📢;quiet>quietly>🤫'],
+ ['suf','-y','full of / like','مليء بـ / يشبه',[6,12],'sun>sunny>☀️;rain>rainy>🌧️;fun>funny>🤡;cloud>cloudy>☁️']
+];
+const AFX = AFF_RAW.map(([t, a, m, ar, ages, ex], n) => ({t, a, m, ar, ages, n, core: a.replace('-', ''), ex: ex.split(';').map(s => { const [b, w, e] = s.split('>'); return {b, w, e: e || ''}; })}));
+const AF_COLS = ['#FFE066','#FFB3C1','#B8F2E6','#C9B8FF','#FFC09F','#A0E7A0','#BDE0FE'];
+const AF = {tab:'pre', items:[], i:0, score:0, done:false, lock:false, tok:0};
+const afLabel = x => x.t === 'pre' ? x.a : x.a;
+function afHas(x, w){ return x.t === 'pre' ? w.startsWith(x.core) : w.endsWith(x.core); }
+function renderAffix(){
+  const tabs = [['pre','⬅️','Prefixes (start of a word)'],['suf','➡️','Suffixes (end of a word)'],['play','🎮','Practice']];
+  const head = `<div class="subtabs">${tabs.map(t => `<button data-aft="${t[0]}" aria-pressed="${AF.tab === t[0]}">${t[1]} ${t[2]}</button>`).join('')}</div>`;
+  const box = $('#afPanel');
+  if (AF.tab === 'play') { box.innerHTML = head + afPlayHTML(); return; }
+  const list = AFX.filter(x => x.t === AF.tab);
+  box.innerHTML = head + `<p class="pnote">${AF.tab === 'pre' ? 'A <b>prefix</b> goes at the <b>start</b> of a word and changes its meaning.' : 'A <b>suffix</b> goes at the <b>end</b> of a word and changes its meaning.'} Tap a word to hear it.</p>
+    <div class="afgrid">${list.map((x, k) => `<div class="afcard${fits(x.ages) ? '' : ' dim'}" style="--c:${AF_COLS[x.n % AF_COLS.length]}">
+      <div class="afh"><b class="afk">${x.a}</b><div class="afm"><b>${esc(x.m)}</b><span class="ar" lang="ar">${esc(x.ar)}</span></div><button class="ibtn" data-afall="${x.n}" aria-label="Hear all words">🔊</button></div>
+      <div class="afex">${x.ex.map(e => `<button class="afw" data-afw="${esc(e.w)}"><span class="em" aria-hidden="true">${e.e}</span><span class="fm">${x.t === 'pre' ? `<i>${x.core}</i> + ${e.b}` : `${e.b} + <i>${x.core}</i>`}</span><b>${esc(e.w)}</b></button>`).join('')}</div></div>`).join('')}</div>`;
+}
+function afGen(){
+  const pool = AFX.filter(x => fits(x.ages)), P = pool.length >= 4 ? pool : AFX;
+  const allEx = AFX.flatMap(x => x.ex.map(e => ({...e, x})));
+  const out = [];
+  const combine = () => { const x = pick(P), e = pick(x.ex);
+    const wrong = shuffle(allEx.filter(y => y.w !== e.w && y.b !== e.b)).slice(0, 2).map(y => y.w);
+    return {t:'combine', q: x.t === 'pre' ? `${x.core}- + ${e.b} = ?` : `${e.b} + -${x.core} = ?`, em: e.e, opts: shuffle([e.w, ...wrong]), ans: e.w}; };
+  const meaning = () => { const x = pick(P), others = shuffle([...new Set(AFX.filter(y => y.m !== x.m).map(y => y.m))]).slice(0, 2);
+    return {t:'meaning', q: `What does the ${x.t === 'pre' ? 'prefix' : 'suffix'} “${x.a}” mean?`, opts: shuffle([x.m, ...others]), ans: x.m, say: x.ex[0].w}; };
+  const odd = () => { const x = pick(P.filter(y => y.a !== '-s')); const e = pick(x.ex);
+    const wrong = shuffle(allEx.filter(y => !afHas(x, y.w))).slice(0, 2).map(y => y.w);
+    return {t:'has', q: `Which word has the ${x.t === 'pre' ? 'prefix' : 'suffix'} “${x.a}”?`, opts: shuffle([e.w, ...wrong]), ans: e.w}; };
+  [combine, combine, meaning, odd, combine, odd].forEach(f => out.push(f()));
+  return out;
+}
+function afPlayHTML(){
+  if (!AF.items.length) { AF.items = afGen(); AF.i = 0; AF.score = 0; AF.done = false; AF.lock = false; }
+  if (AF.done) {
+    const won = earned.has('af-kids');
+    return `<div class="gdone"><div class="big" aria-hidden="true">🏆</div><p class="ph">You got ${AF.score} out of ${AF.items.length}!</p><p class="pnote" style="margin:0">${won ? '⭐ You have the star for this game!' : 'Get 5 or more right the first time to win a star.'}</p><button class="rbtn solid" data-afagain>↺ Play again</button></div>`;
+  }
+  const it = AF.items[AF.i];
+  return `${dots(AF.items.length, AF.i)}<p class="pnote" style="text-align:center">Prefix &amp; Suffix practice</p>
+    ${it.em ? `<div class="gscene"><span class="bigem" aria-hidden="true">${it.em}</span></div>` : ''}
+    <p class="prompt" style="text-align:center">${esc(it.q)}</p>
+    <div class="choices">${it.opts.map(o => `<button data-afo="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
+}
+$('#affixes').addEventListener('click', e => {
+  const t = e.target; let b;
+  if ((b = t.closest('[data-aft]'))) { AF.tab = b.dataset.aft; if (AF.tab === 'play') { AF.items = []; AF.tok++; } renderAffix(); return; }
+  if ((b = t.closest('[data-afw]'))) { b.classList.add('hit'); setTimeout(() => b.classList.remove('hit'), 500); sayP(b.dataset.afw); return; }
+  if ((b = t.closest('[data-afall]'))) { sayP(AFX[+b.dataset.afall].ex.map(x => x.w).join(', ')); return; }
+  if (t.closest('[data-afagain]')) { AF.items = []; AF.tok++; renderAffix(); return; }
+  if ((b = t.closest('[data-afo]'))) {
+    if (AF.lock) return;
+    const it = AF.items[AF.i];
+    if (b.dataset.afo !== it.ans) { b.disabled = true; b.classList.remove('wrong'); void b.offsetWidth; b.classList.add('wrong'); it.missed = true; reward(false); return; }
+    AF.lock = true; b.classList.add('right'); document.querySelectorAll('#afPanel .choices button').forEach(x => x.disabled = true);
+    if (!it.missed) AF.score++;
+    sayP(it.t === 'meaning' ? it.say : it.ans); reward(true);
+    const tok = AF.tok;
+    setTimeout(() => {
+      if (tok !== AF.tok) return;
+      AF.lock = false; AF.i++;
+      if (AF.i >= AF.items.length) { AF.done = true; if (AF.score >= 5) award('af-kids'); }
+      renderAffix();
+    }, 1700);
+  }
+});
+
 /* ---------- Start the Play Zone ---------- */
 syncSfxBtn();
 soundOn = sfxOn && canSpeak;
-renderSongs(); renderGames(); renderStories(); renderPhonics(); renderBadges(); renderIrr(); newIrrRound();
+renderSongs(); renderGames(); renderStories(); renderPhonics(); renderBadges(); renderIrr(); newIrrRound(); renderWF(); renderLab(); renderAffix();
 updateCounter();
 badgesReady = true;
 
@@ -2180,6 +2683,3 @@ applyBand();
 resetDeck();
 renderDecks();
 </script>
-
-</body>
-</html>
